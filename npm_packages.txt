@@ -1,0 +1,5 @@
+/usr/lib
+├── @google/gemini-cli@0.35.2
+├── corepack@0.34.6
+└── npm@11.11.0
+
